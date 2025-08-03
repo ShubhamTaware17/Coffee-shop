@@ -13,7 +13,7 @@ menuCloseButton.addEventListener("click", () => menuOpenButton. click());
 //Close menu when the nav link is clicked 
 navlinks.forEach(link =>{
     link.addEventListener("click", () => menuOpenButton. click());
-
+    console.log(link, `this is the link`);
 } )
 
 // Initialize Swiper
